@@ -34,7 +34,7 @@ npx prisma generate
 npm run dev
 ```
 
-> Note: an earlier `.env` with a live database credential was committed to this repo's history and has since been removed and the credential rotated. Always keep `.env` out of version control (see `.gitignore`).
+> Note: an earlier `.env` with a live database credential was committed to this repo's history and has been removed from history — rotate that database credential if you have not already. Always keep `.env` out of version control (see `.gitignore`).
 
 ---
 
